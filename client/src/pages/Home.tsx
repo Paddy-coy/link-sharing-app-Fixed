@@ -16,7 +16,7 @@ import {
 } from '@hello-pangea/dnd';
 import { AnimatePresence } from 'framer-motion';
 import { API } from '../App';
-import { useEffect } from 'react';
+
 import LoginRequiredModal from './components/LoginRequiredModal';
 import { useLoginModal } from './contexts/LoginModalContext';
 // import { useEffect } from 'react';
