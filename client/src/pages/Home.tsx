@@ -39,30 +39,30 @@ const Home = () => {
     dispatch({ type: 'link/reorderLinks', payload: linksWithOrder });
   };
 
-  useEffect(() => {
-    const checkAuth = async () => {
-      const authRes = await fetch(`${API}/checkAuth`, {
-        credentials: 'include',
-      });
-      const data = await authRes.json().catch(() => ({}));
-      console.log(
-        'authRes.ok:',
-        authRes.ok,
-        'status:',
-        authRes.status,
-        'body:',
-        data,
-      );
+  // useEffect(() => {
+  //   const checkAuth = async () => {
+  //     const authRes = await fetch(`${API}/checkAuth`, {
+  //       credentials: 'include',
+  //     });
+  //     const data = await authRes.json().catch(() => ({}));
+  //     console.log(
+  //       'authRes.ok:',
+  //       authRes.ok,
+  //       'status:',
+  //       authRes.status,
+  //       'body:',
+  //       data,
+  //     );
 
-      // If fetch succeeded but user is not authenticated
-      if (!authRes.ok || authRes.status === 401) {
-        openModal();
-      } else {
-        closeModal();
-      }
-    };
-    checkAuth();
-  }, []);
+  //     // If fetch succeeded but user is not authenticated
+  //     if (!authRes.ok || authRes.status === 401) {
+  //       openModal();
+  //     } else {
+  //       closeModal();
+  //     }
+  //   };
+  //   checkAuth();
+  // }, []);
 
   const handleSave = async () => {
     try {
