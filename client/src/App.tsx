@@ -42,6 +42,11 @@ const router = createBrowserRouter([
   { element: <PublicProfile />, path: '/profile/:id' },
 ]);
 const App = () => {
+return (
+   <div>
+    <h1>Link Sharing App</h1>
+   </div>
+)
   const toastState = useSelector((state: RootState) => state.toast);
   const dispatch = useDispatch<AppDispatch>();
   useEffect(() => {
@@ -65,7 +70,9 @@ const App = () => {
         theme="light"
       />
       <RouterProvider router={router} />
+     
     </>
+    
   );
 };
 
